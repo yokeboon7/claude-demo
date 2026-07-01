@@ -7,7 +7,9 @@ description: Create a git commit with context
 ## Context
 
 - Current git status: !`git status`
+- Current git diff: !`git diff HEAD`
 - Current branch: !`git branch --show-current`
+- Recent commits: !`git log --oneline -10`
 
 ## Your task
 
